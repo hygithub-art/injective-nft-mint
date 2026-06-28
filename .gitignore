@@ -1,0 +1,35 @@
+node_modules/
+.env
+.env.local
+.env.production
+
+# 结果文件
+nft-*.json
+contract-deployed.json
+
+# 图片文件
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.svg
+
+# IDE 和编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 构建输出
+dist/
+build/
+*.wasm
+
+# 日志文件
+*.log
